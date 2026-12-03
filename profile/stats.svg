@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Tran Tuan Hung's GitHub Stats, Rank: B</title>
-        <desc id="descId">Total Stars Earned: 0, Total Commits  (last year) : 1889, Total PRs: 202, Total Issues: 0, Contributed to (last year): 16</desc>
+        <desc id="descId">Total Stars Earned: 0, Total Commits  (last year) : 1906, Total PRs: 202, Total Issues: 0, Contributed to (last year): 16</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 148.74585882669106;
+        stroke-dashoffset: 148.7356106756712;
       }
     }
   
